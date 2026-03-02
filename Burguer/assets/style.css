@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #b00505;
+background: linear-gradient(80deg, rgb(236, 2, 2) 0%, rgba(157, 4, 4, 1) 0%, rgba(0, 0, 0, 1) 60%);
+font-family: 'Lato';
+}
+
+
+header {
+    background-color: rgba(71, 3, 3, 0.363);
+    display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    font-family: 'Orbitron';
+}
+
+nav {
+    margin-top: 18px;
+    display: flex;
+    gap: 30px;
+    font-size: 18px;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    margin-right: 50px;
+}
+
+a:hover {
+    color: #f70404;
+}
+
+#Home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+h1 {
+    background: linear-gradient(90deg, #fff, red);
+    background-clip: text;
+    color: transparent;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+
+
+h2 {
+    color: #ffffffa6;
+    width: 980px;
+    font-size: 26px;
+    
+}
+
+.Espaço {
+    width: 450px;
+    display: flex;
+    padding: 20px;
+    border-radius: 40px;
+}
+
+.Local {
+    display: flex ;
+}
+
+
+
+h3 {
+    color: #ffffff9a;
+    font-size: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Cardápio {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.Card {
+    background-color: rgba(0, 0, 0, 0.466);
+    width: 450px;
+    height: 68vh;
+    padding: 14px;
+    border-radius: 50px; 
+    margin: 30px;
+}
+
+.Food {
+    width: 350px;
+    margin-top: 10px;
+}
+
+h4 {
+    color: #fff;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+}
+
+p {
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    font-size: 15px;
+    margin: 14px;  
+}
+
+ #Contact {
+    background-color: rgba(0, 0, 0, 0.815);
+    color: #fff;
+    height: 14vh;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.Info {
+    display: flex;
+    justify-content: space-between;
+    gap: 340px;
+}
+
+.E-mail {
+    display: flex;
+    gap: 8px;
+}
+
+.Number {
+    display: flex;
+    gap: 8px;
+}
